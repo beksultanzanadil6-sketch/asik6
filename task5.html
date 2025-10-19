@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 5 - Mouse Events</title>
+  <style>
+    body { text-align: center; padding: 50px; font-family: Arial; }
+    #box { width: 200px; height: 200px; margin: auto; background: #fdcb6e; border-radius: 10px; transition: 0.3s; }
+  </style>
+</head>
+<body>
+    <nav class="navbar">
+  <a href="index.html" class="nav-btn">Task 0</a>
+  <a href="task1.html" class="nav-btn">Task 1</a>
+  <a href="task2.html" class="nav-btn">Task 2</a>
+  <a href="task3.html" class="nav-btn">Task 3</a>
+  <a href="task4.html" class="nav-btn">Task 4</a>
+  <a href="task5.html" class="nav-btn">Task 5</a>
+  <a href="task6.html" class="nav-btn">Task 6</a>
+  <a href="task7.html" class="nav-btn">Task 7</a>
+  <a href="task8_todo.html" class="nav-btn">Task 8</a>
+</nav>
+
+<style>
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #007bff;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+  }
+
+  .nav-btn {
+    color: #cce0ff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  .nav-btn:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .nav-btn.active {
+    background-color: #0056b3;
+    color: #fff;
+  }
+
+  /* Чтобы контент не перекрывался панелью */
+  body {
+    padding-top: 60px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+</style>
+
+<script>
+  // Подсветка активной ссылки
+  document.querySelectorAll('.nav-btn').forEach(link => {
+    if (link.href === window.location.href) {
+      link.classList.add('active');
+    }
+  });
+</script>
+
+  <h1>Task 5: Mouse Events</h1>
+  <div id="box" onmouseover="hoverBox()" onmouseout="leaveBox()"></div>
+
+  <script src="task5.js"></script>
+</body>
+</html>
